@@ -1,0 +1,10 @@
+{
+  "trial_id": "E2-B3-none-001",
+  "mode": "offline",
+  "arp_packets_processed": 84,
+  "invalid_arp_packets": 0,
+  "alerts": 1,
+  "probes_deferred": 0,
+  "baseline_entries": 2,
+  "learning_complete": true
+}

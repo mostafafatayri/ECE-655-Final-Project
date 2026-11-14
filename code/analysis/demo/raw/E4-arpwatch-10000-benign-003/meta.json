@@ -1,0 +1,7 @@
+{
+  "synthetic": true,
+  "tool": "arpwatch",
+  "rate": 10000,
+  "traffic": "benign",
+  "sent_packets": 1000
+}

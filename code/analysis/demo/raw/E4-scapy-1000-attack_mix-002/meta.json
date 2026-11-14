@@ -1,0 +1,7 @@
+{
+  "synthetic": true,
+  "tool": "scapy",
+  "rate": 1000,
+  "traffic": "attack_mix",
+  "sent_packets": 1000
+}

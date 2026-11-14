@@ -1,0 +1,4 @@
+condition,throughput_mbps_n,throughput_mbps_mean,throughput_mbps_lo,throughput_mbps_hi,rtt_ms_n,rtt_ms_mean,rtt_ms_lo,rtt_ms_hi,ping_loss_percent_n,ping_loss_percent_mean,ping_loss_percent_lo,ping_loss_percent_hi,throughput_mbps_change_percent,rtt_ms_change_percent
+attack,3,80.90663903811758,78.5790022491175,83.23427582711766,3,2.560866666666667,2.4742787573496847,2.6474545759836494,3,0.0,0.0,0.0,-19.781618018758476,140.79611346183984
+baseline,3,100.85797923104083,96.23919803428748,105.47676042779418,3,1.0635000000000001,0.9863072442617734,1.1406927557382267,3,0.0,0.0,0.0,0.0,0.0
+forwarding_disabled,3,0.0,0.0,0.0,0,,,,3,100.0,100.0,100.0,-100.0,

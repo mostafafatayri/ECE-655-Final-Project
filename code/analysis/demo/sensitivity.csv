@@ -1,0 +1,13 @@
+req_ttl_s,rule,alerts,first_ts
+1.0,R1_mac_changed,20,60.01
+1.0,R2_gateway_second_mac,20,60.0
+1.0,R3_mac_multi_ip,39,60.01
+1.0,R4_unsolicited,40,60.0
+5.0,R1_mac_changed,20,60.01
+5.0,R2_gateway_second_mac,20,60.0
+5.0,R3_mac_multi_ip,39,60.01
+5.0,R4_unsolicited,34,63.0
+10.0,R1_mac_changed,20,60.01
+10.0,R2_gateway_second_mac,20,60.0
+10.0,R3_mac_multi_ip,39,60.01
+10.0,R4_unsolicited,24,68.0

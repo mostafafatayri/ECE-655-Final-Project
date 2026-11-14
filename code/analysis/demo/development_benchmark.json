@@ -1,0 +1,12 @@
+{
+  "label": "development benchmark; includes resets, excludes disk decode",
+  "packets": 20000,
+  "arp_packets_processed": 20000,
+  "wall_s": 0.252405040897429,
+  "cpu_s": 0.251695,
+  "packets_per_second": 79237.72016949333,
+  "peak_rss_mb": 87.81824,
+  "repeats": 20,
+  "alerts": 5540,
+  "baseline_loaded": true
+}

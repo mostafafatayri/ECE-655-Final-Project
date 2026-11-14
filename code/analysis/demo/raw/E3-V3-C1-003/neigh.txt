@@ -1,0 +1,1 @@
+10.10.10.1 dev enp0s3 lladdr 02:00:00:00:00:01 PERMANENT

@@ -1,0 +1,4 @@
+trial_id,variant,config,restored,restored_ms,timing_origin,status
+E1-V1-none-001,V1,none,1,310.0,first_alert,ok
+E1-V1-none-002,V1,none,0,,first_alert,ok
+E1-V1-none-003,V1,none,1,330.0,first_alert,ok

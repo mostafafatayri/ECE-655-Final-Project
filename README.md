@@ -1,1 +1,2 @@
 # ECE 655 Final Project
+We first validated the detector using synthetic ARP captures with known scenarios. We used an offline benchmark to measure its processing speed on the development Mac. We then use the same detector in the VM lab to evaluate real traffic, live detection, and mitigation. The offline benchmark is separate from the live lab measurements.

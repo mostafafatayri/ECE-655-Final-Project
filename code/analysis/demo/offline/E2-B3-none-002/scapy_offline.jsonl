@@ -1,0 +1,1 @@
+{"ts": 1793000062.0, "observed_ts": 1793000062.0, "rule": "R1_mac_changed", "ip": "10.10.10.10", "mac": "02:00:00:00:00:77", "expected": "02:00:00:00:00:10", "verified": null, "kind": "alert", "clock": "pcap"}

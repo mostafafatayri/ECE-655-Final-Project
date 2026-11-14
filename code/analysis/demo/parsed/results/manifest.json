@@ -1,0 +1,14 @@
+{
+  "synthetic": true,
+  "tables": [
+    "T1_detection.csv",
+    "T2_latency.csv",
+    "T1_T2_combined.csv",
+    "T3_false_alarms.csv",
+    "T4_static_arp.csv",
+    "E4_overhead.csv",
+    "E4_detection.csv",
+    "E5_service.csv",
+    "restoration_summary.csv"
+  ]
+}

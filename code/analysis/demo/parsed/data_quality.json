@@ -1,0 +1,30 @@
+{
+  "source": "/Users/mostafafatayri/Desktop/Fall2026-2027/NetworkSecurity/finalProject/code/analysis/demo/raw",
+  "synthetic": true,
+  "trial_folders": 105,
+  "rows": {
+    "trials": 60,
+    "e2": 60,
+    "e3": 12,
+    "e4": 54,
+    "e5": 9,
+    "restoration": 3
+  },
+  "issues": [],
+  "config": {
+    "synthetic": true,
+    "gateway_ip": "10.10.10.1",
+    "gateway_mac": "02:00:00:00:00:01",
+    "victim_ip": "10.10.10.10",
+    "victim_mac": "02:00:00:00:00:10",
+    "attacker_ip": "10.10.10.66",
+    "attacker_mac": "02:00:00:00:00:66",
+    "monitor_ip": "10.10.10.99",
+    "monitor_mac": "02:00:00:00:00:99",
+    "timezone": "UTC",
+    "snort_pattern": "\\[112:",
+    "victim_ssh": "lab@10.10.10.10",
+    "victim_iface": "enp0s3"
+  },
+  "raw_unchanged": true
+}

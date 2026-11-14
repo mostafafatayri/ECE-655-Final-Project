@@ -1,0 +1,7 @@
+{
+  "synthetic": true,
+  "purpose": "Integration fixtures only; never use as experimental findings",
+  "scapy": "actual offline rule execution; no live probes",
+  "other_tools": "invented fixture log lines, not actual tool executions",
+  "E3_E4_E5": "invented fixture measurements; not VM or network measurements"
+}

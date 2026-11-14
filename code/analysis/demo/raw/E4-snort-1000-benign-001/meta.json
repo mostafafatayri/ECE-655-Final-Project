@@ -1,0 +1,7 @@
+{
+  "synthetic": true,
+  "tool": "snort",
+  "rate": 1000,
+  "traffic": "benign",
+  "sent_packets": 1000
+}

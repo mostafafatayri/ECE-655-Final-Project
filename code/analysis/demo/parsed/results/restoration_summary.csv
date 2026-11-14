@@ -1,0 +1,2 @@
+config,variant,timing_origin,n,k,excluded,rate,lo,hi,restored_ms_n,restored_ms_mean,restored_ms_lo,restored_ms_hi
+none,V1,first_alert,3,2,0,0.6666666666666666,0.2076549551264879,0.9385096847238394,2,320.0,192.93795263825305,447.062047361747

@@ -1,0 +1,1 @@
+{"ts": 1793000060.201, "observed_ts": 1793000060.201, "rule": "R5_burst", "ip": "10.10.10.1", "mac": "02:00:00:00:00:01", "expected": "02:00:00:00:00:01", "verified": null, "kind": "alert", "clock": "pcap"}

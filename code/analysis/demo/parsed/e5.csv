@@ -1,0 +1,10 @@
+trial_id,variant,config,condition,throughput_mbps,rtt_ms,ping_loss_percent,status
+E5-V1-baseline-001,V1,baseline,baseline,102.54481725439794,1.0524,0.0,ok
+E5-V1-attack-001,V1,attack,attack,81.5460098844415,2.5961,0.0,ok
+E5-V1-forwarding_disabled-001,V1,forwarding_disabled,forwarding_disabled,0.0,,100.0,ok
+E5-V1-baseline-002,V1,baseline,baseline,98.8643578663303,1.0395,0.0,ok
+E5-V1-attack-002,V1,attack,attack,79.83106175470857,2.5601,0.0,ok
+E5-V1-forwarding_disabled-002,V1,forwarding_disabled,forwarding_disabled,0.0,,100.0,ok
+E5-V1-baseline-003,V1,baseline,baseline,101.16476257239427,1.0986,0.0,ok
+E5-V1-attack-003,V1,attack,attack,81.34284547520264,2.5264,0.0,ok
+E5-V1-forwarding_disabled-003,V1,forwarding_disabled,forwarding_disabled,0.0,,100.0,ok

@@ -1,0 +1,70 @@
+{
+  "platform": "macOS-26.2-arm64-arm-64bit",
+  "python": "3.12.14",
+  "versions": {
+    "scapy": "2.8.0",
+    "pandas": "3.1.0",
+    "matplotlib": "3.11.2",
+    "scipy": "1.18.1",
+    "numpy": "2.5.4",
+    "psutil": "7.2.2",
+    "pytest": "9.1.1",
+    "jupyter": "1.1.1"
+  },
+  "scenarios": [
+    {
+      "file": "attack_gratuitous.pcap",
+      "packets": 100,
+      "rules": [
+        "R2_gateway_second_mac",
+        "R4_unsolicited"
+      ],
+      "first_alert": 60.0
+    },
+    {
+      "file": "attack_low_rate.pcap",
+      "packets": 86,
+      "rules": [
+        "R1_mac_changed",
+        "R2_gateway_second_mac",
+        "R3_mac_multi_ip",
+        "R4_unsolicited"
+      ],
+      "first_alert": 60.0
+    },
+    {
+      "file": "attack_two_way.pcap",
+      "packets": 120,
+      "rules": [
+        "R1_mac_changed",
+        "R2_gateway_second_mac",
+        "R3_mac_multi_ip",
+        "R4_unsolicited"
+      ],
+      "first_alert": 60.0
+    },
+    {
+      "file": "benign_mac_change.pcap",
+      "packets": 84,
+      "rules": [
+        "R1_mac_changed"
+      ],
+      "first_alert": 62.0
+    },
+    {
+      "file": "burst.pcap",
+      "packets": 280,
+      "rules": [
+        "R2_gateway_second_mac",
+        "R5_burst"
+      ],
+      "first_alert": 60.0
+    },
+    {
+      "file": "clean.pcap",
+      "packets": 80,
+      "rules": [],
+      "first_alert": null
+    }
+  ]
+}

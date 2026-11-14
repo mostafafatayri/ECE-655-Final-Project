@@ -1,0 +1,13 @@
+trial_id,variant,config,attack_success,neighbour_changed,status
+E3-V1-C1-001,V1,C1,1,False,ok
+E3-V3-C1-001,V3,C1,1,False,ok
+E3-V1-C2-001,V1,C2,0,False,ok
+E3-V3-C2-001,V3,C2,0,False,ok
+E3-V1-C1-002,V1,C1,0,False,ok
+E3-V3-C1-002,V3,C1,0,False,ok
+E3-V1-C2-002,V1,C2,0,False,ok
+E3-V3-C2-002,V3,C2,0,False,ok
+E3-V1-C1-003,V1,C1,1,False,ok
+E3-V3-C1-003,V3,C1,1,False,ok
+E3-V1-C2-003,V1,C2,0,False,ok
+E3-V3-C2-003,V3,C2,0,False,ok

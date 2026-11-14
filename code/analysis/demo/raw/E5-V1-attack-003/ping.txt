@@ -1,0 +1,2 @@
+10 packets transmitted, 10 received, 0% packet loss
+rtt min/avg/max/mdev = 2.4264/2.5264/2.6264/0.1 ms
