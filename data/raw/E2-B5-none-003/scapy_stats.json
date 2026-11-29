@@ -1,0 +1,8 @@
+{
+  "arp_packets_processed": 590,
+  "invalid_arp_packets": 0,
+  "alerts": 0,
+  "probes_deferred": 0,
+  "baseline_entries": 4,
+  "learning_complete": true
+}

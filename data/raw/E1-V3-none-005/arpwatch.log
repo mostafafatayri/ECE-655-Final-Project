@@ -1,0 +1,644 @@
+1795977486.788449 
+1795977486.788543 From: arpwatch (Arpwatch monitor)
+1795977486.788553 To: root
+1795977486.788559 Subject: new station (10.10.10.10) enp0s3
+1795977486.788564 
+1795977486.788569             hostname: <unknown>
+1795977486.788574           ip address: 10.10.10.10
+1795977486.788579            interface: enp0s3
+1795977486.788583     ethernet address: 08:00:27:15:c4:28
+1795977486.788588      ethernet vendor: PCS Systemtechnik GmbH
+1795977486.788592            timestamp: Sunday, November 29, 2026 18:38:06 +0000
+1795977486.789259 
+1795977486.789283 From: arpwatch (Arpwatch monitor)
+1795977486.789290 To: root
+1795977486.789295 Subject: new station (10.10.10.1) enp0s3
+1795977486.789299 
+1795977486.789304             hostname: <unknown>
+1795977486.789309           ip address: 10.10.10.1
+1795977486.789313            interface: enp0s3
+1795977486.789318     ethernet address: 08:00:27:1c:5e:35
+1795977486.789322      ethernet vendor: PCS Systemtechnik GmbH
+1795977486.789326            timestamp: Sunday, November 29, 2026 18:38:06 +0000
+1795977515.196151 
+1795977515.196202 From: arpwatch (Arpwatch monitor)
+1795977515.196210 To: root
+1795977515.196215 Subject: changed ethernet address (10.10.10.1) enp0s3
+1795977515.196221 
+1795977515.196226             hostname: <unknown>
+1795977515.196231           ip address: 10.10.10.1
+1795977515.196236            interface: enp0s3
+1795977515.196241     ethernet address: 08:00:27:6e:6e:b4
+1795977515.196245      ethernet vendor: PCS Systemtechnik GmbH
+1795977515.196250 old ethernet address: 08:00:27:1c:5e:35
+1795977515.196255  old ethernet vendor: PCS Systemtechnik GmbH
+1795977515.196259            timestamp: Sunday, November 29, 2026 18:38:34 +0000
+1795977515.196265   previous timestamp: Sunday, November 29, 2026 18:38:33 +0000
+1795977515.196269                delta: 1 second
+1795977515.200560 
+1795977515.200598 From: arpwatch (Arpwatch monitor)
+1795977515.200606 To: root
+1795977515.200612 Subject: new station (monitor) enp0s3
+1795977515.200616 
+1795977515.200622             hostname: monitor
+1795977515.200626           ip address: 10.10.10.99
+1795977515.200632            interface: enp0s3
+1795977515.200636     ethernet address: 08:00:27:19:02:b1
+1795977515.200641      ethernet vendor: PCS Systemtechnik GmbH
+1795977515.200646            timestamp: Sunday, November 29, 2026 18:38:34 +0000
+1795977515.202521 
+1795977515.202546 From: arpwatch (Arpwatch monitor)
+1795977515.202553 To: root
+1795977515.202558 Subject: flip flop (10.10.10.1) enp0s3
+1795977515.202562 
+1795977515.202566             hostname: <unknown>
+1795977515.202571           ip address: 10.10.10.1
+1795977515.202575            interface: enp0s3
+1795977515.202579     ethernet address: 08:00:27:1c:5e:35
+1795977515.202583      ethernet vendor: PCS Systemtechnik GmbH
+1795977515.202587 old ethernet address: 08:00:27:6e:6e:b4
+1795977515.202591  old ethernet vendor: PCS Systemtechnik GmbH
+1795977515.202595            timestamp: Sunday, November 29, 2026 18:38:34 +0000
+1795977515.202600   previous timestamp: Sunday, November 29, 2026 18:38:34 +0000
+1795977515.202604                delta: 0 seconds
+1795977516.383698 
+1795977516.383731 From: arpwatch (Arpwatch monitor)
+1795977516.383739 To: root
+1795977516.383742 Subject: flip flop (10.10.10.1) enp0s3
+1795977516.383745 
+1795977516.383747             hostname: <unknown>
+1795977516.383750           ip address: 10.10.10.1
+1795977516.383752            interface: enp0s3
+1795977516.383754     ethernet address: 08:00:27:6e:6e:b4
+1795977516.383757      ethernet vendor: PCS Systemtechnik GmbH
+1795977516.383759 old ethernet address: 08:00:27:1c:5e:35
+1795977516.383761  old ethernet vendor: PCS Systemtechnik GmbH
+1795977516.383764            timestamp: Sunday, November 29, 2026 18:38:35 +0000
+1795977516.383766   previous timestamp: Sunday, November 29, 2026 18:38:34 +0000
+1795977516.383769                delta: 1 second
+1795977516.385179 
+1795977516.385197 From: arpwatch (Arpwatch monitor)
+1795977516.385201 To: root
+1795977516.385204 Subject: flip flop (10.10.10.1) enp0s3
+1795977516.385206 
+1795977516.385209             hostname: <unknown>
+1795977516.385222           ip address: 10.10.10.1
+1795977516.385224            interface: enp0s3
+1795977516.385226     ethernet address: 08:00:27:1c:5e:35
+1795977516.385229      ethernet vendor: PCS Systemtechnik GmbH
+1795977516.385231 old ethernet address: 08:00:27:6e:6e:b4
+1795977516.385233  old ethernet vendor: PCS Systemtechnik GmbH
+1795977516.385235            timestamp: Sunday, November 29, 2026 18:38:36 +0000
+1795977516.385240   previous timestamp: Sunday, November 29, 2026 18:38:35 +0000
+1795977516.385243                delta: 1 second
+1795977517.408039 
+1795977517.408093 From: arpwatch (Arpwatch monitor)
+1795977517.408102 To: root
+1795977517.408107 Subject: flip flop (10.10.10.1) enp0s3
+1795977517.408113 
+1795977517.408118             hostname: <unknown>
+1795977517.408124           ip address: 10.10.10.1
+1795977517.408128            interface: enp0s3
+1795977517.408133     ethernet address: 08:00:27:6e:6e:b4
+1795977517.408138      ethernet vendor: PCS Systemtechnik GmbH
+1795977517.408143 old ethernet address: 08:00:27:1c:5e:35
+1795977517.408148  old ethernet vendor: PCS Systemtechnik GmbH
+1795977517.408153            timestamp: Sunday, November 29, 2026 18:38:36 +0000
+1795977517.408158   previous timestamp: Sunday, November 29, 2026 18:38:36 +0000
+1795977517.408162                delta: 0 seconds
+1795977517.412466 
+1795977517.412501 From: arpwatch (Arpwatch monitor)
+1795977517.412507 To: root
+1795977517.412512 Subject: flip flop (10.10.10.1) enp0s3
+1795977517.412516 
+1795977517.412520             hostname: <unknown>
+1795977517.412524           ip address: 10.10.10.1
+1795977517.412528            interface: enp0s3
+1795977517.412532     ethernet address: 08:00:27:1c:5e:35
+1795977517.412536      ethernet vendor: PCS Systemtechnik GmbH
+1795977517.412540 old ethernet address: 08:00:27:6e:6e:b4
+1795977517.412544  old ethernet vendor: PCS Systemtechnik GmbH
+1795977517.412548            timestamp: Sunday, November 29, 2026 18:38:36 +0000
+1795977517.412552   previous timestamp: Sunday, November 29, 2026 18:38:36 +0000
+1795977517.412556                delta: 0 seconds
+1795977518.655597 
+1795977518.655640 From: arpwatch (Arpwatch monitor)
+1795977518.655648 To: root
+1795977518.655653 Subject: flip flop (10.10.10.1) enp0s3
+1795977518.655658 
+1795977518.655663             hostname: <unknown>
+1795977518.655668           ip address: 10.10.10.1
+1795977518.655673            interface: enp0s3
+1795977518.655678     ethernet address: 08:00:27:6e:6e:b4
+1795977518.655683      ethernet vendor: PCS Systemtechnik GmbH
+1795977518.655688 old ethernet address: 08:00:27:1c:5e:35
+1795977518.655692  old ethernet vendor: PCS Systemtechnik GmbH
+1795977518.655697            timestamp: Sunday, November 29, 2026 18:38:37 +0000
+1795977518.655702   previous timestamp: Sunday, November 29, 2026 18:38:36 +0000
+1795977518.655707                delta: 1 second
+1795977520.618711 
+1795977520.618761 From: arpwatch (Arpwatch monitor)
+1795977520.618770 To: root
+1795977520.618777 Subject: flip flop (10.10.10.1) enp0s3
+1795977520.618783 
+1795977520.618789             hostname: <unknown>
+1795977520.618794           ip address: 10.10.10.1
+1795977520.618800            interface: enp0s3
+1795977520.618807     ethernet address: 08:00:27:1c:5e:35
+1795977520.618812      ethernet vendor: PCS Systemtechnik GmbH
+1795977520.618818 old ethernet address: 08:00:27:6e:6e:b4
+1795977520.618824  old ethernet vendor: PCS Systemtechnik GmbH
+1795977520.618829            timestamp: Sunday, November 29, 2026 18:38:38 +0000
+1795977520.618835   previous timestamp: Sunday, November 29, 2026 18:38:38 +0000
+1795977520.618841                delta: 0 seconds
+1795977520.621492 
+1795977520.621521 From: arpwatch (Arpwatch monitor)
+1795977520.621528 To: root
+1795977520.621533 Subject: flip flop (10.10.10.1) enp0s3
+1795977520.621537 
+1795977520.621542             hostname: <unknown>
+1795977520.621547           ip address: 10.10.10.1
+1795977520.621551            interface: enp0s3
+1795977520.621555     ethernet address: 08:00:27:6e:6e:b4
+1795977520.621560      ethernet vendor: PCS Systemtechnik GmbH
+1795977520.621574 old ethernet address: 08:00:27:1c:5e:35
+1795977520.621577  old ethernet vendor: PCS Systemtechnik GmbH
+1795977520.621580            timestamp: Sunday, November 29, 2026 18:38:40 +0000
+1795977520.621584   previous timestamp: Sunday, November 29, 2026 18:38:39 +0000
+1795977520.621587                delta: 1 second
+1795977522.731633 
+1795977522.731686 From: arpwatch (Arpwatch monitor)
+1795977522.731695 To: root
+1795977522.731700 Subject: flip flop (10.10.10.1) enp0s3
+1795977522.731706 
+1795977522.731711             hostname: <unknown>
+1795977522.731716           ip address: 10.10.10.1
+1795977522.731721            interface: enp0s3
+1795977522.731726     ethernet address: 08:00:27:1c:5e:35
+1795977522.731731      ethernet vendor: PCS Systemtechnik GmbH
+1795977522.731736 old ethernet address: 08:00:27:6e:6e:b4
+1795977522.731740  old ethernet vendor: PCS Systemtechnik GmbH
+1795977522.731745            timestamp: Sunday, November 29, 2026 18:38:40 +0000
+1795977522.731751   previous timestamp: Sunday, November 29, 2026 18:38:40 +0000
+1795977522.731755                delta: 0 seconds
+1795977522.732495 
+1795977522.732515 From: arpwatch (Arpwatch monitor)
+1795977522.732522 To: root
+1795977522.732528 Subject: flip flop (10.10.10.1) enp0s3
+1795977522.732533 
+1795977522.732538             hostname: <unknown>
+1795977522.732543           ip address: 10.10.10.1
+1795977522.732548            interface: enp0s3
+1795977522.732552     ethernet address: 08:00:27:6e:6e:b4
+1795977522.732557      ethernet vendor: PCS Systemtechnik GmbH
+1795977522.732561 old ethernet address: 08:00:27:1c:5e:35
+1795977522.732565  old ethernet vendor: PCS Systemtechnik GmbH
+1795977522.732570            timestamp: Sunday, November 29, 2026 18:38:41 +0000
+1795977522.732575   previous timestamp: Sunday, November 29, 2026 18:38:40 +0000
+1795977522.732579                delta: 1 second
+1795977522.733494 
+1795977522.733508 From: arpwatch (Arpwatch monitor)
+1795977522.733515 To: root
+1795977522.733519 Subject: flip flop (10.10.10.1) enp0s3
+1795977522.733524 
+1795977522.733529             hostname: <unknown>
+1795977522.733534           ip address: 10.10.10.1
+1795977522.733538            interface: enp0s3
+1795977522.733542     ethernet address: 08:00:27:1c:5e:35
+1795977522.733547      ethernet vendor: PCS Systemtechnik GmbH
+1795977522.733551 old ethernet address: 08:00:27:6e:6e:b4
+1795977522.733555  old ethernet vendor: PCS Systemtechnik GmbH
+1795977522.733559            timestamp: Sunday, November 29, 2026 18:38:41 +0000
+1795977522.733563   previous timestamp: Sunday, November 29, 2026 18:38:41 +0000
+1795977522.733567                delta: 0 seconds
+1795977522.734160 
+1795977522.734172 From: arpwatch (Arpwatch monitor)
+1795977522.734178 To: root
+1795977522.734183 Subject: flip flop (10.10.10.1) enp0s3
+1795977522.734188 
+1795977522.734191             hostname: <unknown>
+1795977522.734196           ip address: 10.10.10.1
+1795977522.734200            interface: enp0s3
+1795977522.734204     ethernet address: 08:00:27:6e:6e:b4
+1795977522.734208      ethernet vendor: PCS Systemtechnik GmbH
+1795977522.734212 old ethernet address: 08:00:27:1c:5e:35
+1795977522.734216  old ethernet vendor: PCS Systemtechnik GmbH
+1795977522.734220            timestamp: Sunday, November 29, 2026 18:38:42 +0000
+1795977522.734223   previous timestamp: Sunday, November 29, 2026 18:38:42 +0000
+1795977522.734227                delta: 0 seconds
+1795977524.697212 
+1795977524.697272 From: arpwatch (Arpwatch monitor)
+1795977524.697279 To: root
+1795977524.697281 Subject: flip flop (10.10.10.1) enp0s3
+1795977524.697283 
+1795977524.697285             hostname: <unknown>
+1795977524.697286           ip address: 10.10.10.1
+1795977524.697288            interface: enp0s3
+1795977524.697289     ethernet address: 08:00:27:1c:5e:35
+1795977524.697291      ethernet vendor: PCS Systemtechnik GmbH
+1795977524.697293 old ethernet address: 08:00:27:6e:6e:b4
+1795977524.697294  old ethernet vendor: PCS Systemtechnik GmbH
+1795977524.697296            timestamp: Sunday, November 29, 2026 18:38:43 +0000
+1795977524.697307   previous timestamp: Sunday, November 29, 2026 18:38:42 +0000
+1795977524.697308                delta: 1 second
+1795977524.697424 
+1795977524.697430 From: arpwatch (Arpwatch monitor)
+1795977524.697432 To: root
+1795977524.697434 Subject: flip flop (10.10.10.1) enp0s3
+1795977524.697436 
+1795977524.697438             hostname: <unknown>
+1795977524.697440           ip address: 10.10.10.1
+1795977524.697442            interface: enp0s3
+1795977524.697443     ethernet address: 08:00:27:6e:6e:b4
+1795977524.697445      ethernet vendor: PCS Systemtechnik GmbH
+1795977524.697446 old ethernet address: 08:00:27:1c:5e:35
+1795977524.697448  old ethernet vendor: PCS Systemtechnik GmbH
+1795977524.697450            timestamp: Sunday, November 29, 2026 18:38:44 +0000
+1795977524.697452   previous timestamp: Sunday, November 29, 2026 18:38:43 +0000
+1795977524.697453                delta: 1 second
+1795977524.697645 
+1795977524.697652 From: arpwatch (Arpwatch monitor)
+1795977524.697655 To: root
+1795977524.697657 Subject: flip flop (10.10.10.1) enp0s3
+1795977524.697658 
+1795977524.697660             hostname: <unknown>
+1795977524.697662           ip address: 10.10.10.1
+1795977524.697664            interface: enp0s3
+1795977524.697665     ethernet address: 08:00:27:1c:5e:35
+1795977524.697667      ethernet vendor: PCS Systemtechnik GmbH
+1795977524.697669 old ethernet address: 08:00:27:6e:6e:b4
+1795977524.697670  old ethernet vendor: PCS Systemtechnik GmbH
+1795977524.697672            timestamp: Sunday, November 29, 2026 18:38:44 +0000
+1795977524.697674   previous timestamp: Sunday, November 29, 2026 18:38:44 +0000
+1795977524.697675                delta: 0 seconds
+1795977526.317310 
+1795977526.317362 From: arpwatch (Arpwatch monitor)
+1795977526.317370 To: root
+1795977526.317375 Subject: flip flop (10.10.10.1) enp0s3
+1795977526.317381 
+1795977526.317386             hostname: <unknown>
+1795977526.317391           ip address: 10.10.10.1
+1795977526.317395            interface: enp0s3
+1795977526.317400     ethernet address: 08:00:27:6e:6e:b4
+1795977526.317405      ethernet vendor: PCS Systemtechnik GmbH
+1795977526.317409 old ethernet address: 08:00:27:1c:5e:35
+1795977526.317413  old ethernet vendor: PCS Systemtechnik GmbH
+1795977526.317418            timestamp: Sunday, November 29, 2026 18:38:45 +0000
+1795977526.317423   previous timestamp: Sunday, November 29, 2026 18:38:44 +0000
+1795977526.317427                delta: 1 second
+1795977526.318318 
+1795977526.318338 From: arpwatch (Arpwatch monitor)
+1795977526.318344 To: root
+1795977526.318349 Subject: flip flop (10.10.10.1) enp0s3
+1795977526.318353 
+1795977526.318357             hostname: <unknown>
+1795977526.318362           ip address: 10.10.10.1
+1795977526.318366            interface: enp0s3
+1795977526.318370     ethernet address: 08:00:27:1c:5e:35
+1795977526.318374      ethernet vendor: PCS Systemtechnik GmbH
+1795977526.318378 old ethernet address: 08:00:27:6e:6e:b4
+1795977526.318382  old ethernet vendor: PCS Systemtechnik GmbH
+1795977526.318386            timestamp: Sunday, November 29, 2026 18:38:45 +0000
+1795977526.318390   previous timestamp: Sunday, November 29, 2026 18:38:45 +0000
+1795977526.318394                delta: 0 seconds
+1795977527.383699 
+1795977527.383750 From: arpwatch (Arpwatch monitor)
+1795977527.383758 To: root
+1795977527.383764 Subject: flip flop (10.10.10.1) enp0s3
+1795977527.383769 
+1795977527.383774             hostname: <unknown>
+1795977527.383779           ip address: 10.10.10.1
+1795977527.383784            interface: enp0s3
+1795977527.383789     ethernet address: 08:00:27:6e:6e:b4
+1795977527.383794      ethernet vendor: PCS Systemtechnik GmbH
+1795977527.383799 old ethernet address: 08:00:27:1c:5e:35
+1795977527.383803  old ethernet vendor: PCS Systemtechnik GmbH
+1795977527.383808            timestamp: Sunday, November 29, 2026 18:38:46 +0000
+1795977527.383813   previous timestamp: Sunday, November 29, 2026 18:38:45 +0000
+1795977527.383818                delta: 1 second
+1795977527.384720 
+1795977527.384752 From: arpwatch (Arpwatch monitor)
+1795977527.384777 To: root
+1795977527.384783 Subject: flip flop (10.10.10.1) enp0s3
+1795977527.384788 
+1795977527.385184             hostname: <unknown>
+1795977527.385197           ip address: 10.10.10.1
+1795977527.385203            interface: enp0s3
+1795977527.385208     ethernet address: 08:00:27:1c:5e:35
+1795977527.385213      ethernet vendor: PCS Systemtechnik GmbH
+1795977527.385218 old ethernet address: 08:00:27:6e:6e:b4
+1795977527.385223  old ethernet vendor: PCS Systemtechnik GmbH
+1795977527.385228            timestamp: Sunday, November 29, 2026 18:38:46 +0000
+1795977527.385233   previous timestamp: Sunday, November 29, 2026 18:38:46 +0000
+1795977527.385237                delta: 0 seconds
+1795977528.431637 
+1795977528.431695 From: arpwatch (Arpwatch monitor)
+1795977528.431704 To: root
+1795977528.431711 Subject: flip flop (10.10.10.1) enp0s3
+1795977528.431717 
+1795977528.431723             hostname: <unknown>
+1795977528.431729           ip address: 10.10.10.1
+1795977528.431734            interface: enp0s3
+1795977528.431740     ethernet address: 08:00:27:6e:6e:b4
+1795977528.431745      ethernet vendor: PCS Systemtechnik GmbH
+1795977528.431751 old ethernet address: 08:00:27:1c:5e:35
+1795977528.431756  old ethernet vendor: PCS Systemtechnik GmbH
+1795977528.431761            timestamp: Sunday, November 29, 2026 18:38:47 +0000
+1795977528.431767   previous timestamp: Sunday, November 29, 2026 18:38:47 +0000
+1795977528.431772                delta: 0 seconds
+1795977529.471420 
+1795977529.471470 From: arpwatch (Arpwatch monitor)
+1795977529.471477 To: root
+1795977529.471482 Subject: flip flop (10.10.10.1) enp0s3
+1795977529.471488 
+1795977529.471492             hostname: <unknown>
+1795977529.471497           ip address: 10.10.10.1
+1795977529.471501            interface: enp0s3
+1795977529.471506     ethernet address: 08:00:27:1c:5e:35
+1795977529.471510      ethernet vendor: PCS Systemtechnik GmbH
+1795977529.471515 old ethernet address: 08:00:27:6e:6e:b4
+1795977529.471519  old ethernet vendor: PCS Systemtechnik GmbH
+1795977529.471524            timestamp: Sunday, November 29, 2026 18:38:48 +0000
+1795977529.471529   previous timestamp: Sunday, November 29, 2026 18:38:48 +0000
+1795977529.471533                delta: 0 seconds
+1795977530.634882 
+1795977530.635387 From: arpwatch (Arpwatch monitor)
+1795977530.635397 To: root
+1795977530.635403 Subject: flip flop (10.10.10.1) enp0s3
+1795977530.635409 
+1795977530.635415             hostname: <unknown>
+1795977530.635466           ip address: 10.10.10.1
+1795977530.635475            interface: enp0s3
+1795977530.635480     ethernet address: 08:00:27:6e:6e:b4
+1795977530.635486      ethernet vendor: PCS Systemtechnik GmbH
+1795977530.635492 old ethernet address: 08:00:27:1c:5e:35
+1795977530.635496  old ethernet vendor: PCS Systemtechnik GmbH
+1795977530.635501            timestamp: Sunday, November 29, 2026 18:38:49 +0000
+1795977530.635508   previous timestamp: Sunday, November 29, 2026 18:38:49 +0000
+1795977530.635513                delta: 0 seconds
+1795977531.747823 
+1795977531.747864 From: arpwatch (Arpwatch monitor)
+1795977531.747870 To: root
+1795977531.747873 Subject: flip flop (10.10.10.1) enp0s3
+1795977531.747877 
+1795977531.747880             hostname: <unknown>
+1795977531.747915           ip address: 10.10.10.1
+1795977531.747920            interface: enp0s3
+1795977531.747923     ethernet address: 08:00:27:1c:5e:35
+1795977531.747926      ethernet vendor: PCS Systemtechnik GmbH
+1795977531.747930 old ethernet address: 08:00:27:6e:6e:b4
+1795977531.747933  old ethernet vendor: PCS Systemtechnik GmbH
+1795977531.747936            timestamp: Sunday, November 29, 2026 18:38:51 +0000
+1795977531.747940   previous timestamp: Sunday, November 29, 2026 18:38:51 +0000
+1795977531.747943                delta: 0 seconds
+1795977533.195939 
+1795977533.195968 From: arpwatch (Arpwatch monitor)
+1795977533.196023 To: root
+1795977533.196025 Subject: flip flop (10.10.10.1) enp0s3
+1795977533.196028 
+1795977533.196030             hostname: <unknown>
+1795977533.196032           ip address: 10.10.10.1
+1795977533.196034            interface: enp0s3
+1795977533.196046     ethernet address: 08:00:27:6e:6e:b4
+1795977533.196048      ethernet vendor: PCS Systemtechnik GmbH
+1795977533.196050 old ethernet address: 08:00:27:1c:5e:35
+1795977533.196051  old ethernet vendor: PCS Systemtechnik GmbH
+1795977533.196053            timestamp: Sunday, November 29, 2026 18:38:52 +0000
+1795977533.196055   previous timestamp: Sunday, November 29, 2026 18:38:52 +0000
+1795977533.196057                delta: 0 seconds
+1795977536.026448 
+1795977536.026467 From: arpwatch (Arpwatch monitor)
+1795977536.026470 To: root
+1795977536.026473 Subject: flip flop (10.10.10.1) enp0s3
+1795977536.026475 
+1795977536.026477             hostname: <unknown>
+1795977536.026478           ip address: 10.10.10.1
+1795977536.026480            interface: enp0s3
+1795977536.026482     ethernet address: 08:00:27:1c:5e:35
+1795977536.026484      ethernet vendor: PCS Systemtechnik GmbH
+1795977536.026485 old ethernet address: 08:00:27:6e:6e:b4
+1795977536.026487  old ethernet vendor: PCS Systemtechnik GmbH
+1795977536.026489            timestamp: Sunday, November 29, 2026 18:38:53 +0000
+1795977536.026491   previous timestamp: Sunday, November 29, 2026 18:38:53 +0000
+1795977536.026492                delta: 0 seconds
+1795977536.027157 
+1795977536.027171 From: arpwatch (Arpwatch monitor)
+1795977536.027174 To: root
+1795977536.027176 Subject: flip flop (10.10.10.1) enp0s3
+1795977536.027178 
+1795977536.027179             hostname: <unknown>
+1795977536.027181           ip address: 10.10.10.1
+1795977536.027183            interface: enp0s3
+1795977536.027185     ethernet address: 08:00:27:6e:6e:b4
+1795977536.027186      ethernet vendor: PCS Systemtechnik GmbH
+1795977536.027188 old ethernet address: 08:00:27:1c:5e:35
+1795977536.027190  old ethernet vendor: PCS Systemtechnik GmbH
+1795977536.027192            timestamp: Sunday, November 29, 2026 18:38:54 +0000
+1795977536.027193   previous timestamp: Sunday, November 29, 2026 18:38:53 +0000
+1795977536.027195                delta: 1 second
+1795977536.027438 
+1795977536.027441 From: arpwatch (Arpwatch monitor)
+1795977536.027443 To: root
+1795977536.027445 Subject: flip flop (10.10.10.1) enp0s3
+1795977536.027447 
+1795977536.027448             hostname: <unknown>
+1795977536.027450           ip address: 10.10.10.1
+1795977536.027452            interface: enp0s3
+1795977536.027453     ethernet address: 08:00:27:1c:5e:35
+1795977536.027455      ethernet vendor: PCS Systemtechnik GmbH
+1795977536.027457 old ethernet address: 08:00:27:6e:6e:b4
+1795977536.027458  old ethernet vendor: PCS Systemtechnik GmbH
+1795977536.027460            timestamp: Sunday, November 29, 2026 18:38:55 +0000
+1795977536.027462   previous timestamp: Sunday, November 29, 2026 18:38:54 +0000
+1795977536.027463                delta: 1 second
+1795977536.027550 
+1795977536.027552 From: arpwatch (Arpwatch monitor)
+1795977536.027554 To: root
+1795977536.027556 Subject: flip flop (10.10.10.1) enp0s3
+1795977536.027558 
+1795977536.027559             hostname: <unknown>
+1795977536.027561           ip address: 10.10.10.1
+1795977536.027563            interface: enp0s3
+1795977536.027564     ethernet address: 08:00:27:6e:6e:b4
+1795977536.027566      ethernet vendor: PCS Systemtechnik GmbH
+1795977536.027568 old ethernet address: 08:00:27:1c:5e:35
+1795977536.027569  old ethernet vendor: PCS Systemtechnik GmbH
+1795977536.027571            timestamp: Sunday, November 29, 2026 18:38:55 +0000
+1795977536.027573   previous timestamp: Sunday, November 29, 2026 18:38:55 +0000
+1795977536.027574                delta: 0 seconds
+1795977536.028207 
+1795977536.028217 From: arpwatch (Arpwatch monitor)
+1795977536.028219 To: root
+1795977536.028221 Subject: flip flop (10.10.10.1) enp0s3
+1795977536.028223 
+1795977536.028225             hostname: <unknown>
+1795977536.028227           ip address: 10.10.10.1
+1795977536.028229            interface: enp0s3
+1795977536.028230     ethernet address: 08:00:27:1c:5e:35
+1795977536.028232      ethernet vendor: PCS Systemtechnik GmbH
+1795977536.028234 old ethernet address: 08:00:27:6e:6e:b4
+1795977536.028241  old ethernet vendor: PCS Systemtechnik GmbH
+1795977536.028243            timestamp: Sunday, November 29, 2026 18:38:56 +0000
+1795977536.028245   previous timestamp: Sunday, November 29, 2026 18:38:55 +0000
+1795977536.028246                delta: 1 second
+1795977537.067603 
+1795977537.067631 From: arpwatch (Arpwatch monitor)
+1795977537.067634 To: root
+1795977537.067636 Subject: flip flop (10.10.10.1) enp0s3
+1795977537.067639 
+1795977537.067640             hostname: <unknown>
+1795977537.067642           ip address: 10.10.10.1
+1795977537.067644            interface: enp0s3
+1795977537.067646     ethernet address: 08:00:27:6e:6e:b4
+1795977537.067648      ethernet vendor: PCS Systemtechnik GmbH
+1795977537.067650 old ethernet address: 08:00:27:1c:5e:35
+1795977537.067651  old ethernet vendor: PCS Systemtechnik GmbH
+1795977537.067653            timestamp: Sunday, November 29, 2026 18:38:56 +0000
+1795977537.067655   previous timestamp: Sunday, November 29, 2026 18:38:56 +0000
+1795977537.067657                delta: 0 seconds
+1795977538.204806 
+1795977538.205013 From: arpwatch (Arpwatch monitor)
+1795977538.205020 To: root
+1795977538.205023 Subject: flip flop (10.10.10.1) enp0s3
+1795977538.205026 
+1795977538.205029             hostname: <unknown>
+1795977538.205032           ip address: 10.10.10.1
+1795977538.205034            interface: enp0s3
+1795977538.205037     ethernet address: 08:00:27:1c:5e:35
+1795977538.205040      ethernet vendor: PCS Systemtechnik GmbH
+1795977538.205043 old ethernet address: 08:00:27:6e:6e:b4
+1795977538.205045  old ethernet vendor: PCS Systemtechnik GmbH
+1795977538.205048            timestamp: Sunday, November 29, 2026 18:38:57 +0000
+1795977538.205051   previous timestamp: Sunday, November 29, 2026 18:38:57 +0000
+1795977538.205053                delta: 0 seconds
+1795977539.530677 
+1795977539.530730 From: arpwatch (Arpwatch monitor)
+1795977539.530738 To: root
+1795977539.530744 Subject: flip flop (10.10.10.1) enp0s3
+1795977539.530749 
+1795977539.531016             hostname: <unknown>
+1795977539.531028           ip address: 10.10.10.1
+1795977539.531034            interface: enp0s3
+1795977539.531039     ethernet address: 08:00:27:6e:6e:b4
+1795977539.531044      ethernet vendor: PCS Systemtechnik GmbH
+1795977539.531049 old ethernet address: 08:00:27:1c:5e:35
+1795977539.531054  old ethernet vendor: PCS Systemtechnik GmbH
+1795977539.531058            timestamp: Sunday, November 29, 2026 18:38:59 +0000
+1795977539.531063   previous timestamp: Sunday, November 29, 2026 18:38:58 +0000
+1795977539.531068                delta: 1 second
+1795977540.979827 
+1795977540.979876 From: arpwatch (Arpwatch monitor)
+1795977540.979884 To: root
+1795977540.979889 Subject: flip flop (10.10.10.1) enp0s3
+1795977540.979894 
+1795977540.979899             hostname: <unknown>
+1795977540.979903           ip address: 10.10.10.1
+1795977540.979908            interface: enp0s3
+1795977540.979913     ethernet address: 08:00:27:1c:5e:35
+1795977540.979918      ethernet vendor: PCS Systemtechnik GmbH
+1795977540.979922 old ethernet address: 08:00:27:6e:6e:b4
+1795977540.979926  old ethernet vendor: PCS Systemtechnik GmbH
+1795977540.979931            timestamp: Sunday, November 29, 2026 18:39:00 +0000
+1795977540.979935   previous timestamp: Sunday, November 29, 2026 18:39:00 +0000
+1795977540.979940                delta: 0 seconds
+1795977542.122400 
+1795977542.122459 From: arpwatch (Arpwatch monitor)
+1795977542.122468 To: root
+1795977542.122474 Subject: flip flop (10.10.10.1) enp0s3
+1795977542.122484 
+1795977542.122489             hostname: <unknown>
+1795977542.122494           ip address: 10.10.10.1
+1795977542.122500            interface: enp0s3
+1795977542.122505     ethernet address: 08:00:27:6e:6e:b4
+1795977542.122510      ethernet vendor: PCS Systemtechnik GmbH
+1795977542.122516 old ethernet address: 08:00:27:1c:5e:35
+1795977542.122521  old ethernet vendor: PCS Systemtechnik GmbH
+1795977542.122526            timestamp: Sunday, November 29, 2026 18:39:01 +0000
+1795977542.122531   previous timestamp: Sunday, November 29, 2026 18:39:00 +0000
+1795977542.122554                delta: 1 second
+1795977542.123595 
+1795977542.123637 From: arpwatch (Arpwatch monitor)
+1795977542.123646 To: root
+1795977542.123651 Subject: flip flop (10.10.10.1) enp0s3
+1795977542.123656 
+1795977542.123661             hostname: <unknown>
+1795977542.123666           ip address: 10.10.10.1
+1795977542.123671            interface: enp0s3
+1795977542.123676     ethernet address: 08:00:27:1c:5e:35
+1795977542.123681      ethernet vendor: PCS Systemtechnik GmbH
+1795977542.123686 old ethernet address: 08:00:27:6e:6e:b4
+1795977542.123690  old ethernet vendor: PCS Systemtechnik GmbH
+1795977542.123695            timestamp: Sunday, November 29, 2026 18:39:01 +0000
+1795977542.123700   previous timestamp: Sunday, November 29, 2026 18:39:01 +0000
+1795977542.123705                delta: 0 seconds
+1795977543.305180 
+1795977543.305243 From: arpwatch (Arpwatch monitor)
+1795977543.305252 To: root
+1795977543.305259 Subject: flip flop (10.10.10.1) enp0s3
+1795977543.305266 
+1795977543.305271             hostname: <unknown>
+1795977543.305277           ip address: 10.10.10.1
+1795977543.305283            interface: enp0s3
+1795977543.305289     ethernet address: 08:00:27:6e:6e:b4
+1795977543.305294      ethernet vendor: PCS Systemtechnik GmbH
+1795977543.305299 old ethernet address: 08:00:27:1c:5e:35
+1795977543.305305  old ethernet vendor: PCS Systemtechnik GmbH
+1795977543.305310            timestamp: Sunday, November 29, 2026 18:39:02 +0000
+1795977543.305316   previous timestamp: Sunday, November 29, 2026 18:39:02 +0000
+1795977543.305321                delta: 0 seconds
+1795977543.306203 
+1795977543.306269 From: arpwatch (Arpwatch monitor)
+1795977543.306279 To: root
+1795977543.306284 Subject: flip flop (10.10.10.1) enp0s3
+1795977543.306290 
+1795977543.306296             hostname: <unknown>
+1795977543.306301           ip address: 10.10.10.1
+1795977543.306306            interface: enp0s3
+1795977543.306311     ethernet address: 08:00:27:1c:5e:35
+1795977543.306316      ethernet vendor: PCS Systemtechnik GmbH
+1795977543.306321 old ethernet address: 08:00:27:6e:6e:b4
+1795977543.306325  old ethernet vendor: PCS Systemtechnik GmbH
+1795977543.306330            timestamp: Sunday, November 29, 2026 18:39:02 +0000
+1795977543.306335   previous timestamp: Sunday, November 29, 2026 18:39:02 +0000
+1795977543.306341                delta: 0 seconds
+1795977544.424505 
+1795977544.424560 From: arpwatch (Arpwatch monitor)
+1795977544.424567 To: root
+1795977544.424572 Subject: flip flop (10.10.10.1) enp0s3
+1795977544.424578 
+1795977544.424583             hostname: <unknown>
+1795977544.424588           ip address: 10.10.10.1
+1795977544.424593            interface: enp0s3
+1795977544.424598     ethernet address: 08:00:27:6e:6e:b4
+1795977544.424602      ethernet vendor: PCS Systemtechnik GmbH
+1795977544.424607 old ethernet address: 08:00:27:1c:5e:35
+1795977544.424612  old ethernet vendor: PCS Systemtechnik GmbH
+1795977544.424616            timestamp: Sunday, November 29, 2026 18:39:03 +0000
+1795977544.424622   previous timestamp: Sunday, November 29, 2026 18:39:02 +0000
+1795977544.424627                delta: 1 second
+1795977545.694671 
+1795977545.694708 From: arpwatch (Arpwatch monitor)
+1795977545.694714 To: root
+1795977545.694718 Subject: flip flop (10.10.10.1) enp0s3
+1795977545.694723 
+1795977545.694726             hostname: <unknown>
+1795977545.694730           ip address: 10.10.10.1
+1795977545.694734            interface: enp0s3
+1795977545.694738     ethernet address: 08:00:27:1c:5e:35
+1795977545.694741      ethernet vendor: PCS Systemtechnik GmbH
+1795977545.694745 old ethernet address: 08:00:27:6e:6e:b4
+1795977545.694748  old ethernet vendor: PCS Systemtechnik GmbH
+1795977545.694752            timestamp: Sunday, November 29, 2026 18:39:04 +0000
+1795977545.694756   previous timestamp: Sunday, November 29, 2026 18:39:03 +0000
+1795977545.694759                delta: 1 second
+1795977550.924052 
+1795977550.924112 From: arpwatch (Arpwatch monitor)
+1795977550.924122 To: root
+1795977550.924129 Subject: new station (10.10.10.66) enp0s3
+1795977550.924151 
+1795977550.924156             hostname: <unknown>
+1795977550.924161           ip address: 10.10.10.66
+1795977550.924166            interface: enp0s3
+1795977550.924170     ethernet address: 08:00:27:6e:6e:b4
+1795977550.924175      ethernet vendor: PCS Systemtechnik GmbH
+1795977550.924180            timestamp: Sunday, November 29, 2026 18:39:10 +0000

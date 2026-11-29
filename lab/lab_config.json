@@ -1,0 +1,11 @@
+{
+  "synthetic": false,
+  "gateway_ip": "10.10.10.1",
+  "victim_ip": "10.10.10.10",
+  "attacker_ip": "10.10.10.66",
+  "monitor_ip": "10.10.10.99",
+  "gateway_mac": "08:00:27:1c:5e:35",
+  "victim_mac": "08:00:27:15:c4:28",
+  "attacker_mac": "08:00:27:6e:6e:b4",
+  "monitor_mac": "08:00:27:19:02:b1"
+}

@@ -1,0 +1,6 @@
+{"ts": 1795977601.386755, "observed_ts": 1795977601.3856745, "rule": "R4_unsolicited", "ip": "10.10.10.1", "mac": "08:00:27:6e:6e:b4", "expected": "08:00:27:1c:5e:35", "verified": null, "kind": "alert", "clock": "wall"}
+{"ts": 1795977602.7980149, "observed_ts": 1795977601.3856745, "rule": "R2_gateway_second_mac", "ip": "10.10.10.1", "mac": "08:00:27:6e:6e:b4", "expected": "08:00:27:1c:5e:35", "verified": false, "kind": "alert", "clock": "wall"}
+{"ts": 1795977631.5000947, "observed_ts": 1795977631.4995618, "rule": "R4_unsolicited", "ip": "10.10.10.1", "mac": "08:00:27:6e:6e:b4", "expected": "08:00:27:1c:5e:35", "verified": null, "kind": "alert", "clock": "wall"}
+{"ts": 1795977632.6197343, "observed_ts": 1795977631.4995618, "rule": "R2_gateway_second_mac", "ip": "10.10.10.1", "mac": "08:00:27:6e:6e:b4", "expected": "08:00:27:1c:5e:35", "verified": false, "kind": "alert", "clock": "wall"}
+{"ts": 1795977661.5867655, "observed_ts": 1795977661.5866551, "rule": "R4_unsolicited", "ip": "10.10.10.1", "mac": "08:00:27:6e:6e:b4", "expected": "08:00:27:1c:5e:35", "verified": null, "kind": "alert", "clock": "wall"}
+{"ts": 1795977662.9214008, "observed_ts": 1795977661.5866551, "rule": "R2_gateway_second_mac", "ip": "10.10.10.1", "mac": "08:00:27:6e:6e:b4", "expected": "08:00:27:1c:5e:35", "verified": false, "kind": "alert", "clock": "wall"}

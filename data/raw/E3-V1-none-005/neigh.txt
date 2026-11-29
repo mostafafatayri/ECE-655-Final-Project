@@ -1,0 +1,1 @@
+10.10.10.1 dev enp0s3 lladdr 08:00:27:6e:6e:b4 REACHABLE 

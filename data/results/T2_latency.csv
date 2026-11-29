@@ -1,0 +1,16 @@
+config,variant,tool,n_detected,median_ms,p95_ms
+none,V1,arpwatch,5,787.243,1543.1948
+none,V1,scapy,5,33.39,58.267399999999995
+none,V1,snort,5,1004.723,1469.3295999999998
+none,V2,arpwatch,5,355.962,1544.8919999999998
+none,V2,scapy,5,1742.864,2660.9812
+none,V2,snort,5,882.871,1610.349
+none,V3,arpwatch,5,719.793,989.0735999999999
+none,V3,scapy,5,2.654,2.7426
+none,V3,snort,5,638.145,712.5268
+none,V4,arpwatch,5,671.135,958.1396
+none,V4,scapy,5,2.51,3.3478
+none,V4,snort,5,670.157,1334.786
+none,V5,arpwatch,5,915.053,1778.9383999999998
+none,V5,scapy,5,7.619,19.9686
+none,V5,snort,5,355.204,779.8452

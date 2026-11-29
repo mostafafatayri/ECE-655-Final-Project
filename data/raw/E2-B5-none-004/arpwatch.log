@@ -1,0 +1,44 @@
+1795985794.029569 
+1795985794.029652 From: arpwatch (Arpwatch monitor)
+1795985794.029663 To: root
+1795985794.029669 Subject: new station (10.10.10.10) enp0s3
+1795985794.029675 
+1795985794.029680             hostname: <unknown>
+1795985794.029686           ip address: 10.10.10.10
+1795985794.029691            interface: enp0s3
+1795985794.029696     ethernet address: 08:00:27:15:c4:28
+1795985794.029701      ethernet vendor: PCS Systemtechnik GmbH
+1795985794.029706            timestamp: Sunday, November 29, 2026 20:56:33 +0000
+1795985794.031640 
+1795985794.031677 From: arpwatch (Arpwatch monitor)
+1795985794.031686 To: root
+1795985794.032265 Subject: new station (10.10.10.1) enp0s3
+1795985794.032276 
+1795985794.032283             hostname: <unknown>
+1795985794.032288           ip address: 10.10.10.1
+1795985794.032293            interface: enp0s3
+1795985794.032298     ethernet address: 08:00:27:1c:5e:35
+1795985794.032303      ethernet vendor: PCS Systemtechnik GmbH
+1795985794.032308            timestamp: Sunday, November 29, 2026 20:56:33 +0000
+1795985815.205171 
+1795985815.205220 From: arpwatch (Arpwatch monitor)
+1795985815.205228 To: root
+1795985815.205233 Subject: new station (monitor) enp0s3
+1795985815.205238 
+1795985815.205243             hostname: monitor
+1795985815.205247           ip address: 10.10.10.99
+1795985815.205252            interface: enp0s3
+1795985815.205256     ethernet address: 08:00:27:19:02:b1
+1795985815.205261      ethernet vendor: PCS Systemtechnik GmbH
+1795985815.205266            timestamp: Sunday, November 29, 2026 20:56:54 +0000
+1795985815.207595 
+1795985815.207623 From: arpwatch (Arpwatch monitor)
+1795985815.207629 To: root
+1795985815.207633 Subject: new station (10.10.10.66) enp0s3
+1795985815.207638 
+1795985815.207641             hostname: <unknown>
+1795985815.207645           ip address: 10.10.10.66
+1795985815.207649            interface: enp0s3
+1795985815.207652     ethernet address: 08:00:27:6e:6e:b4
+1795985815.207656      ethernet vendor: PCS Systemtechnik GmbH
+1795985815.207660            timestamp: Sunday, November 29, 2026 20:56:54 +0000

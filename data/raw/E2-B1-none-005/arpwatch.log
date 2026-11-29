@@ -1,0 +1,33 @@
+1795985861.789310 
+1795985861.789359 From: arpwatch (Arpwatch monitor)
+1795985861.789363 To: root
+1795985861.789366 Subject: new station (10.10.10.10) enp0s3
+1795985861.789367 
+1795985861.789370             hostname: <unknown>
+1795985861.789371           ip address: 10.10.10.10
+1795985861.789373            interface: enp0s3
+1795985861.789375     ethernet address: 08:00:27:15:c4:28
+1795985861.789377      ethernet vendor: PCS Systemtechnik GmbH
+1795985861.789378            timestamp: Sunday, November 29, 2026 20:57:41 +0000
+1795985861.789567 
+1795985861.789574 From: arpwatch (Arpwatch monitor)
+1795985861.789577 To: root
+1795985861.789578 Subject: new station (10.10.10.1) enp0s3
+1795985861.789581 
+1795985861.789582             hostname: <unknown>
+1795985861.789584           ip address: 10.10.10.1
+1795985861.789586            interface: enp0s3
+1795985861.789587     ethernet address: 08:00:27:1c:5e:35
+1795985861.789589      ethernet vendor: PCS Systemtechnik GmbH
+1795985861.789591            timestamp: Sunday, November 29, 2026 20:57:41 +0000
+1795985883.218132 
+1795985883.218190 From: arpwatch (Arpwatch monitor)
+1795985883.218199 To: root
+1795985883.218204 Subject: new station (monitor) enp0s3
+1795985883.218210 
+1795985883.218216             hostname: monitor
+1795985883.218221           ip address: 10.10.10.99
+1795985883.218226            interface: enp0s3
+1795985883.218231     ethernet address: 08:00:27:19:02:b1
+1795985883.218236      ethernet vendor: PCS Systemtechnik GmbH
+1795985883.218241            timestamp: Sunday, November 29, 2026 20:58:02 +0000

@@ -1,0 +1,14 @@
+<frozen runpy>:128: RuntimeWarning: 'detector.detector' found in sys.modules after import of package 'detector', but prior to execution of 'detector.detector'; this may result in unpredictable behaviour
+Exception ignored in: <function SuperSocket.__del__ at 0x79f2c47a39c0>
+Traceback (most recent call last):
+  File "/usr/lib/python3/dist-packages/scapy/supersocket.py", line 274, in __del__
+    self.close()
+  File "/usr/lib/python3/dist-packages/scapy/arch/linux.py", line 552, in close
+    SuperSocket.close(self)
+  File "/usr/lib/python3/dist-packages/scapy/supersocket.py", line 210, in close
+    self.ins.close()
+  File "/usr/lib/python3.12/socket.py", line 504, in close
+    self._real_close()
+  File "/usr/lib/python3.12/socket.py", line 498, in _real_close
+    _ss.close(self)
+KeyboardInterrupt: 

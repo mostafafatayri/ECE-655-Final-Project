@@ -1,0 +1,7 @@
+1795976173.594608 11/29-18:16:12.924534  [**] [112:3:1] (spp_arpspoof) Ethernet/ARP Mismatch request for Destination [**]
+1795976173.594662 11/29-18:16:12.924534  [**] [112:4:1] (spp_arpspoof) Attempted ARP cache overwrite attack [**]
+1795976204.892355 11/29-18:16:42.983120  [**] [112:3:1] (spp_arpspoof) Ethernet/ARP Mismatch request for Destination [**]
+1795976204.892383 11/29-18:16:42.983120  [**] [112:4:1] (spp_arpspoof) Attempted ARP cache overwrite attack [**]
+1795976235.197828 11/29-18:17:13.276851  [**] [112:3:1] (spp_arpspoof) Ethernet/ARP Mismatch request for Destination [**]
+1795976235.198522 11/29-18:17:13.276851  [**] [112:4:1] (spp_arpspoof) Attempted ARP cache overwrite attack [**]
+1795976271.392646 *** Caught Term-Signal
