@@ -34,18 +34,16 @@ Stated plainly so reviewers do not look for it:
 - The monitor VM's disk was corrupted late in the project. All reported results were collected before that. Any detector demo afterwards is a replay of recorded pcaps.
 
 ## Repository layout
-attacks/ Attack scripts run on the attacker VM (run_attack.sh, randmac.py, lowrate.py, gratuitous.py)
-lab/ Lab setup and trial automation (setup_*.sh, env.sh, trial.sh, batch.sh, collect.sh, demo scripts)
-code/
-detector/ Scapy detector, rules, mitigation helper, synthetic pcap generators, unit tests, DESIGN.md
-harness/ Parsers for raw trial folders (parse_all.py, e_parsers.py, tsline.py)
-analysis/ Statistics and figures (analysis.py, analysis.ipynb)
-arp_config.py Config validators (see note below)
-data/
-raw/ One folder per real trial (75): E1 (attacks), E2 (benign events), E3 (static ARP)
-parsed/ Validated CSV tables derived from data/raw, plus data_quality.json
-results/ Final tables (T1 to T4), figures (F1, F2) and NOTES.md
 
+- `attacks/`: attack scripts run on the attacker VM (`run_attack.sh`, `randmac.py`, `lowrate.py`, `gratuitous.py`)
+- `lab/`: lab setup and trial automation (`setup_*.sh`, `env.sh`, `trial.sh`, `batch.sh`, `collect.sh`, demo scripts)
+- `code/detector/`: Scapy detector, rules, mitigation helper, synthetic pcap generators, unit tests, `DESIGN.md`
+- `code/harness/`: parsers for raw trial folders (`parse_all.py`, `e_parsers.py`, `tsline.py`)
+- `code/analysis/`: statistics and figures (`analysis.py`, `analysis.ipynb`)
+- `code/arp_config.py`: config validators (see the notes for reviewers)
+- `data/raw/`: one folder per real trial (75): E1 attacks, E2 benign events, E3 static ARP
+- `data/parsed/`: validated CSV tables derived from `data/raw`, plus `data_quality.json`
+- `data/results/`: final tables (T1 to T4), figures (F1, F2) and `NOTES.md`
 Each main folder has its own README with details.
 
 `code/analysis/demo/` and `code/detector/pcaps/OnsynthaticData/` contain **synthetic** data used only to validate the detector and test the pipeline. They are not lab measurements. Slides and the report keep them separate from the real results.
