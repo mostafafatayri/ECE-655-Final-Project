@@ -1,0 +1,34 @@
+# Claude AI usage disclosure: EECE655 ARP spoofing project
+
+Nov 30, 2026 · @Fadel
+
+Jad Eido used Claude (Anthropic) as a coding and review assistant for the lab and the repository; every measurement came from his own lab runs. The use of  Claude was done to make up for lost time due to the technical issues that happened with Jad on his storage drive.
+
+## What Claude was used for
+
+| Area | What Claude did | What Jad did |
+| --- | --- | --- |
+| Lab setup | Wrote and revised the VM setup and defense scripts (`setup_defense.sh`, `env.sh`, SSH keys, Snort host table, Scapy baseline) | Built the four VirtualBox VMs, ran every script, fixed the host settings, pasted outputs and screenshots back |
+| Experiment automation | Wrote `trial.sh`, `batch.sh`, `collect.sh`, the attack wrappers and the V5 fallback (`randmac.py`) for E1 (attacks), E2 (benign events) and E3 (static ARP) | Ran all batches, watched them, and decided which trials to keep, rerun or drop |
+| Repository | Wrote the main README and the per-folder READMEs and checked that the documented commands reproduce the committed tables | Reviewed and pushed them with git |
+
+## Problems solved with Claude
+
+| Problem | Cause found | Outcome |
+| --- | --- | --- |
+| `setup_defense.sh` failed with permission errors and a corrupted Snort host entry | Ran with `sudo`, SSH keys missing, root-owned files in `/tmp` | Run `setup_keys.sh` first, remove the files, rerun without `sudo` |
+| E2 batch lost the victim | Legitimate MAC-change event B3 made the victim take a new DHCP address | B3 dropped from the batches and reported as not completed |
+| Monitor VM would not boot | Its base disk header was zeroed after a forced power-off | Not recoverable; the demo uses the other three VMs and an offline replay of recorded captures |
+
+## What AI did not do, and how it was checked
+
+- Claude had no access to the lab. Jad ran every command and returned the output, so each script was tested on the real VMs before it was relied on.
+- All experiment data (75 trials) comes from Jad's own runs. Claude did not produce, edit or invent any measurements.
+- Numbers in the report and slides are the committed result tables; Claude pointed out where claims went beyond them (for example overhead and restoration time, which were not measured).
+- Claude-written report text is highlighted yellow.
+- The README commands were run on the repository copy and reproduced the committed latency table exactly; the 26 detector unit tests passed.
+- Decisions such as dropping B3, using n = 5 and the demo format were Jad's.
+
+## Related disclosures and what to confirm
+
+- This page was written by Claude from the working session. The earliest lab-building stages come from a session summary, not the full transcript, so Jad should read the tables and fix anything that does not match what he remembers before submitting.
